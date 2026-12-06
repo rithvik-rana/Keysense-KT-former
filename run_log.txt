@@ -1,0 +1,2 @@
+/Users/rithvikrana/Library/Application Support/Claude/scratch-workspaces/b5532fb2-f1cc-4df6-8386-f2546384a47c/65cefb7e-98f9-40a5-aa32-0e3914b84514/scratch-2026-12-06-cae94a/keysense/src/kinematics.py:37: DtypeWarning: Columns (4) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(path, keep_default_na=False)
