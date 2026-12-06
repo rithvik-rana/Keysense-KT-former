@@ -52,8 +52,8 @@ Install **Python 3.10+** (python.org; on Windows tick "Add Python to PATH") and 
 (git-scm.com). Then:
 
 ```bash
-git clone https://github.com/rithvik-rana/keysense.git
-cd keysense
+git clone https://github.com/rithvik-rana/Keysense-KT-former.git
+cd Keysense-KT-former
 python -m venv .venv
 ```
 
