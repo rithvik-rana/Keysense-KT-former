@@ -139,7 +139,7 @@ def plot_auc(res):
     ax.barh(names, auc, xerr=err, color=colors, capsize=3)
     ax.axvline(0.5, color="grey", ls="--", lw=1)
     ax.set_xlim(0.3, 1.0); ax.set_xlabel("subject-level ROC-AUC (95% bootstrap CI)")
-    ax.set_title("Proxy task on KeyRecs: unseen-person classification")
+    ax.set_title("KeyRecs proxy task: people never seen in training")
     fig.tight_layout(); fig.savefig(OUT / "model_comparison_auc.png", dpi=200); plt.close(fig)
 
 
