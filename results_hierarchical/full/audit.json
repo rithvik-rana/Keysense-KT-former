@@ -1,0 +1,35 @@
+{
+  "n_events": 562583,
+  "n_subjects": 99,
+  "n_sessions": 198,
+  "subjects_without_demographics": [],
+  "missing_values": {
+    "ht_ms": 13,
+    "iki_ms": 198,
+    "ft_ms": 198
+  },
+  "missing_iki_last_keystroke_of_session": 198,
+  "malformed_rows_unescaped_quote_key": 13,
+  "sessions_per_subject": {
+    "2": 99
+  },
+  "negative_hold_time": 0,
+  "negative_flight_time_key_overlap": 97919,
+  "negative_iki": 8526,
+  "pauses_over_2s": 1663,
+  "gaps_over_30s_capped": 600,
+  "events_per_subject": {
+    "min": 4738,
+    "median": 5655,
+    "max": 6813
+  },
+  "key_category_counts": {
+    "ALPHA": 400654,
+    "SPACE": 93871,
+    "BACKSPACE": 37470,
+    "PUNCT": 16710,
+    "OTHER": 13878
+  },
+  "hold_time_ms_median": 91.0,
+  "flight_time_ms_median": 81.0
+}

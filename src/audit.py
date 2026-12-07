@@ -22,6 +22,11 @@ def audit(events, demographics, out_path=None) -> dict:
         "n_sessions": int(events.groupby(["subject_id", "session"]).ngroups),
         "subjects_without_demographics": sorted(set(events["subject_id"]) - set(demographics["participant"])),
         "missing_values": {c: int(events[c].isna().sum()) for c in ["ht_ms", "iki_ms", "ft_ms"]},
+        "missing_iki_last_keystroke_of_session": int(
+            events.groupby(["subject_id", "session"])["iki_ms"].apply(lambda s: s.iloc[-1:].isna().sum()).sum()),
+        "malformed_rows_unescaped_quote_key": int(events.get("malformed_row", False).sum()),
+        "sessions_per_subject": {str(k): int(v) for k, v in
+                                 events.groupby("subject_id")["session"].nunique().value_counts().items()},
         "negative_hold_time": int((events["ht_ms"] < 0).sum()),
         "negative_flight_time_key_overlap": int((events["ft_ms"] < 0).sum()),
         "negative_iki": int((events["iki_ms"] < 0).sum()),

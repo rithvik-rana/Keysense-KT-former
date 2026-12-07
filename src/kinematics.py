@@ -33,18 +33,26 @@ def key_category(key: str) -> int:
 
 
 def load_events(path) -> pd.DataFrame:
-    """Load free-text.csv into a tidy event table (times in milliseconds)."""
-    df = pd.read_csv(path, keep_default_na=False)
+    """Load free-text.csv into a tidy event table (times in milliseconds).
+
+    Known data issues, kept visible rather than hidden:
+      * the last keystroke of every session has no next key, so its IKI/FT are empty (NaN);
+      * when the typed key was a double quote ("), the file does not escape it, so the CSV reader
+        merges that row with the next one. Those rows are flagged `malformed_row` and their hold
+        time is NaN; chunks containing any NaN are skipped in build_chunks.
+    """
+    df = pd.read_csv(path, keep_default_na=False, dtype=str)
     df.columns = [c.strip() for c in df.columns]
     df = df[[c for c in df.columns if c and not c.startswith("Unnamed")]]
     out = pd.DataFrame({
         "subject_id": df["participant"],
         "session": df["session"].astype(int),
-        "key_cat": df["key1"].astype(str).map(key_category).astype(np.int64),
-        "next_cat": df["key2"].astype(str).map(key_category).astype(np.int64),
+        "key_cat": df["key1"].map(key_category).astype(np.int64),
+        "next_cat": df["key2"].map(key_category).astype(np.int64),
         "ht_ms": pd.to_numeric(df["DU.key1.key1"], errors="coerce") * 1000,
         "iki_ms": pd.to_numeric(df["DD.key1.key2"], errors="coerce") * 1000,
         "ft_ms": pd.to_numeric(df["UD.key1.key2"], errors="coerce") * 1000,
+        "malformed_row": df["key2"].str.contains("\n", regex=False),
     })
     out["event_idx"] = out.groupby(["subject_id", "session"]).cumcount()
     return out
@@ -55,30 +63,61 @@ def log_ms(v):
     return np.log1p(np.clip(v, 0, None))
 
 
+
 def build_chunks(events: pd.DataFrame, chunk_len: int = 128):
-    """Cut every session into non-overlapping windows of `chunk_len` keystrokes."""
-    cats, feats, taus, subjects = [], [], [], []
-    for (subj, _sess), g in events.groupby(["subject_id", "session"], sort=False):
+    """Cut every session into non-overlapping windows of chunk_len keystrokes.
+
+    Each chunk retains its participant and session ID so that chunks
+    can later be aggregated into session-level representations.
+    """
+    cats, feats, taus = [], [], []
+    subjects, sessions = [], []
+
+    for (subj, sess), g in events.groupby(
+        ["subject_id", "session"], sort=False
+    ):
         g = g.sort_values("event_idx")
         n = len(g) // chunk_len
+
         for c in range(n):
             w = g.iloc[c * chunk_len:(c + 1) * chunk_len]
+
+            # Skip chunks containing missing timing measurements.
             if w[["ht_ms", "iki_ms", "ft_ms"]].isna().any().any():
                 continue
-            ht, ft, iki = w["ht_ms"].to_numpy(), w["ft_ms"].to_numpy(), w["iki_ms"].to_numpy()
+
+            ht = w["ht_ms"].to_numpy()
+            ft = w["ft_ms"].to_numpy()
+            iki = w["iki_ms"].to_numpy()
+
             gap = np.clip(iki, 0, SLEEP_GAP_MS)
-            tau = np.concatenate([[0.0], np.cumsum(gap[:-1])]) / 1000.0   # elapsed seconds since chunk start
-            x = np.stack([log_ms(ht), log_ms(ft), log_ms(iki), (ft > PAUSE_MS).astype(float)], axis=1)
+
+            tau = np.concatenate(
+                [[0.0], np.cumsum(gap[:-1])]
+            ) / 1000.0
+
+            x = np.stack([
+                log_ms(ht),
+                log_ms(ft),
+                log_ms(iki),
+                (ft > PAUSE_MS).astype(float)
+            ], axis=1)
+
             cats.append(w["key_cat"].to_numpy())
             feats.append(x)
             taus.append(tau)
+
             subjects.append(subj)
+            sessions.append(int(sess))
+
     return {
         "cat": np.asarray(cats, dtype=np.int64),
         "x": np.asarray(feats, dtype=np.float32),
         "tau": np.asarray(taus, dtype=np.float32),
         "subject": np.asarray(subjects),
+        "session": np.asarray(sessions, dtype=np.int64),
     }
+
 
 
 def _describe(v, prefix):

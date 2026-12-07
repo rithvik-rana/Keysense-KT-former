@@ -1,0 +1,110 @@
+[1/4] loading and auditing data ...
+/Users/rithvikrana/KeySense/src/kinematics.py:37: DtypeWarning: Columns (4) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(path, keep_default_na=False)
+      562,583 keystrokes, 99 people, 198 sessions
+[2/4] pre-backspace slowdown analysis ...
+[3/4] building keystroke chunks ...
+      4,285 chunks of 128 keystrokes; 39 female / 60 male
+[4/4] 5-fold subject-grouped CV x 3 seeds ...
+      seed 0 fold 0 GB baseline (summary stats)            1.8s
+      seed 0 fold 0 Transformer, index RoPE               35.7s
+      seed 0 fold 0 KT-Former, time RoPE (ours)           35.8s
+      seed 0 fold 0 Ablation: no position                 33.2s
+      seed 0 fold 0 Ablation: time RoPE, no key tokens    33.7s
+      seed 0 fold 1 GB baseline (summary stats)            1.8s
+      seed 0 fold 1 Transformer, index RoPE               34.9s
+      seed 0 fold 1 KT-Former, time RoPE (ours)           34.8s
+      seed 0 fold 1 Ablation: no position                 32.1s
+      seed 0 fold 1 Ablation: time RoPE, no key tokens    34.2s
+      seed 0 fold 2 GB baseline (summary stats)            1.8s
+      seed 0 fold 2 Transformer, index RoPE               34.3s
+      seed 0 fold 2 KT-Former, time RoPE (ours)           35.0s
+      seed 0 fold 2 Ablation: no position                 33.8s
+      seed 0 fold 2 Ablation: time RoPE, no key tokens    41.7s
+      seed 0 fold 3 GB baseline (summary stats)            1.9s
+      seed 0 fold 3 Transformer, index RoPE               35.9s
+      seed 0 fold 3 KT-Former, time RoPE (ours)           35.4s
+      seed 0 fold 3 Ablation: no position                 33.6s
+      seed 0 fold 3 Ablation: time RoPE, no key tokens    34.8s
+      seed 0 fold 4 GB baseline (summary stats)            1.8s
+      seed 0 fold 4 Transformer, index RoPE               34.8s
+      seed 0 fold 4 KT-Former, time RoPE (ours)           35.0s
+      seed 0 fold 4 Ablation: no position                 33.7s
+      seed 0 fold 4 Ablation: time RoPE, no key tokens    36.0s
+      seed 1 fold 0 GB baseline (summary stats)            1.8s
+      seed 1 fold 0 Transformer, index RoPE               34.7s
+      seed 1 fold 0 KT-Former, time RoPE (ours)           36.2s
+      seed 1 fold 0 Ablation: no position                 32.9s
+      seed 1 fold 0 Ablation: time RoPE, no key tokens    34.4s
+      seed 1 fold 1 GB baseline (summary stats)            1.9s
+      seed 1 fold 1 Transformer, index RoPE               34.9s
+      seed 1 fold 1 KT-Former, time RoPE (ours)           35.5s
+      seed 1 fold 1 Ablation: no position                 35.3s
+      seed 1 fold 1 Ablation: time RoPE, no key tokens    36.2s
+      seed 1 fold 2 GB baseline (summary stats)            1.8s
+      seed 1 fold 2 Transformer, index RoPE               36.3s
+      seed 1 fold 2 KT-Former, time RoPE (ours)           34.5s
+      seed 1 fold 2 Ablation: no position                 34.6s
+      seed 1 fold 2 Ablation: time RoPE, no key tokens    35.6s
+      seed 1 fold 3 GB baseline (summary stats)            2.0s
+      seed 1 fold 3 Transformer, index RoPE               35.6s
+      seed 1 fold 3 KT-Former, time RoPE (ours)           36.2s
+      seed 1 fold 3 Ablation: no position                 33.9s
+      seed 1 fold 3 Ablation: time RoPE, no key tokens    35.3s
+      seed 1 fold 4 GB baseline (summary stats)            1.8s
+      seed 1 fold 4 Transformer, index RoPE               36.1s
+      seed 1 fold 4 KT-Former, time RoPE (ours)           36.5s
+      seed 1 fold 4 Ablation: no position                 34.4s
+      seed 1 fold 4 Ablation: time RoPE, no key tokens    35.9s
+      seed 2 fold 0 GB baseline (summary stats)            1.9s
+      seed 2 fold 0 Transformer, index RoPE               38.5s
+      seed 2 fold 0 KT-Former, time RoPE (ours)           41.0s
+      seed 2 fold 0 Ablation: no position                 38.6s
+      seed 2 fold 0 Ablation: time RoPE, no key tokens    41.0s
+      seed 2 fold 1 GB baseline (summary stats)            2.0s
+      seed 2 fold 1 Transformer, index RoPE               41.7s
+      seed 2 fold 1 KT-Former, time RoPE (ours)           41.2s
+      seed 2 fold 1 Ablation: no position                 37.9s
+      seed 2 fold 1 Ablation: time RoPE, no key tokens    33.7s
+      seed 2 fold 2 GB baseline (summary stats)            1.8s
+      seed 2 fold 2 Transformer, index RoPE               33.4s
+      seed 2 fold 2 KT-Former, time RoPE (ours)           33.5s
+      seed 2 fold 2 Ablation: no position                 31.8s
+      seed 2 fold 2 Ablation: time RoPE, no key tokens    33.0s
+      seed 2 fold 3 GB baseline (summary stats)            1.8s
+      seed 2 fold 3 Transformer, index RoPE               33.3s
+      seed 2 fold 3 KT-Former, time RoPE (ours)           35.7s
+      seed 2 fold 3 Ablation: no position                 33.8s
+      seed 2 fold 3 Ablation: time RoPE, no key tokens    33.4s
+      seed 2 fold 4 GB baseline (summary stats)            1.9s
+      seed 2 fold 4 Transformer, index RoPE               33.8s
+      seed 2 fold 4 KT-Former, time RoPE (ours)           33.8s
+      seed 2 fold 4 Ablation: no position                 32.2s
+      seed 2 fold 4 Ablation: time RoPE, no key tokens    33.6s
+
+# KeySense results (KeyRecs proxy experiment)
+
+Data: 562,583 keystrokes, 99 participants, 4,285 chunks of 128 keystrokes.
+Proxy label: gender (39 female / 60 male). 5-fold subject-grouped CV, 3 seed(s), 10 epochs. No participant appears in both training and test data.
+
+## Model comparison (subject level, mean ± sd over seeds)
+
+| Model | AUC | 95% CI | Macro-F1 | Accuracy | Sensitivity | Specificity |
+|---|---|---|---|---|---|---|
+| GB baseline (summary stats) | 0.626 ± 0.036 | 0.51–0.74 | 0.590 | 0.633 | 0.393 | 0.789 |
+| Transformer, index RoPE | 0.674 ± 0.016 | 0.56–0.79 | 0.625 | 0.636 | 0.590 | 0.667 |
+| KT-Former, time RoPE (ours) | 0.668 ± 0.011 | 0.56–0.78 | 0.623 | 0.633 | 0.598 | 0.656 |
+| Ablation: no position | 0.665 ± 0.012 | 0.56–0.79 | 0.615 | 0.626 | 0.581 | 0.656 |
+| Ablation: time RoPE, no key tokens | 0.628 ± 0.031 | 0.52–0.75 | 0.624 | 0.650 | 0.496 | 0.750 |
+
+## Pre-backspace slowdown (gap ÷ person's own median gap)
+
+| Gap position | Median ratio | IQR | % of people slower than normal | Wilcoxon p |
+|---|---|---|---|---|
+| -6 | 1.00 | 0.96–1.04 | 42% | 7.3e-01 |
+| -5 | 0.99 | 0.95–1.05 | 45% | 3.1e-01 |
+| -4 | 0.98 | 0.94–1.02 | 33% | 2.5e-03 |
+| -3 | 1.00 | 0.94–1.05 | 46% | 3.4e-01 |
+| -2 | 1.06 | 0.99–1.12 | 69% | 3.4e-04 |
+| -1 | 2.73 | 2.42–3.06 | 100% | 8.3e-18 |
+

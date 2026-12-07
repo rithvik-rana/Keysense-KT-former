@@ -1,16 +1,21 @@
 """kt_former.py - Keystroke-Temporal Transformer (KT-Former).
 
-Pieces (paper Sec. 4.2):
+Building blocks (paper Sec. 4.2):
   KinematicEmbedding      h_i = LayerNorm(W x_i + b + E[c_i])
   RotaryEmbedding         rotates queries/keys by an angle proportional to a position.
-                          pos_mode="time"  -> position = elapsed seconds tau_i   (continuous-time RoPE, ours)
-                          pos_mode="index" -> position = token number i         (standard RoPE, ablation)
+                          pos_mode="time"  -> position = elapsed seconds tau_i   (continuous-time RoPE)
+                          pos_mode="index" -> position = token number i         (standard RoPE)
                           pos_mode="none"  -> no position at all                (ablation)
-  SessionEncoder          L pre-norm Transformer blocks
-  AttentivePool           one vector per chunk/session
-  HierarchicalAggregator  attention over many session vectors (+ hour-of-day). Needs session
-                          timestamps, which KeyRecs does not have, so experiments here average
-                          chunk probabilities per subject instead; the module is unit-tested.
+  KTFormer                chunk encoder: embedding -> L pre-norm Transformer blocks -> attentive pool
+                          -> one vector per chunk (+ a classification head for chunk-level training)
+
+Two ways of turning chunks into a participant prediction:
+  * chunk-level (original):  KTFormer predicts every chunk; chunk probabilities are averaged per person.
+  * hierarchical (proposed): HierarchicalKTFormer encodes every chunk, pools chunks -> session vectors,
+                             pools sessions -> one participant vector, and predicts once per person.
+
+HierarchicalAggregator (hour-of-day attention, paper Stage 4) is kept for future work but is NOT used:
+KeyRecs has no session timestamps, so there is no hour-of-day to give it.
 """
 import math
 
@@ -85,6 +90,8 @@ class Block(nn.Module):
 
 
 class AttentivePool(nn.Module):
+    """Weighted average of the valid items: alpha = softmax(w^T tanh(W h)). Padded items get weight 0."""
+
     def __init__(self, d=64):
         super().__init__()
         self.W = nn.Linear(d, d)
@@ -97,10 +104,13 @@ class AttentivePool(nn.Module):
 
 
 class KTFormer(nn.Module):
+    """Chunk encoder (+ head). Used directly for chunk-level models A and B."""
+
     def __init__(self, d=64, n_heads=4, n_layers=2, ffn=128, dropout=0.2,
                  pos_mode="time", time_scale=10.0, use_key_tokens=True):
         super().__init__()
         assert pos_mode in {"time", "index", "none"}
+        self.d = d
         self.pos_mode, self.time_scale = pos_mode, time_scale
         self.embed = KinematicEmbedding(4, d, use_key_tokens)
         self.blocks = nn.ModuleList([Block(d, n_heads, ffn, dropout) for _ in range(n_layers)])
@@ -116,6 +126,7 @@ class KTFormer(nn.Module):
         return None
 
     def encode(self, cat, x, tau, mask=None):
+        """(N, T) keystroke chunks -> (N, d) chunk vectors."""
         if mask is None:
             mask = cat != PAD
         h = self.embed(x, cat)
@@ -130,8 +141,50 @@ class KTFormer(nn.Module):
         return self.head(z).squeeze(-1)
 
 
+class SessionHierarchicalAggregator(nn.Module):
+    """Two attentive pools: chunks -> one vector per session, sessions -> one vector per participant."""
+
+    def __init__(self, d=64):
+        super().__init__()
+        self.chunk_pool = AttentivePool(d)
+        self.session_pool = AttentivePool(d)
+
+    def forward(self, z, chunk_mask):
+        # z: (B, S, C, d) chunk vectors; chunk_mask: (B, S, C), True = real chunk
+        # B = participants, S = sessions, C = chunks per session
+        B, S, C, D = z.shape
+        session_mask = chunk_mask.any(-1)                                   # (B, S): session has >= 1 chunk
+        session_vecs, chunk_w = self.chunk_pool(z.reshape(B * S, C, D), chunk_mask.reshape(B * S, C))
+        session_vecs = session_vecs.reshape(B, S, D)
+        participant_vecs, session_w = self.session_pool(session_vecs, session_mask)
+        return participant_vecs, chunk_w.reshape(B, S, C), session_w
+
+
+class HierarchicalKTFormer(nn.Module):
+    """Proposed model C (and ablations D, E): chunk encoder -> session pool -> participant pool -> head."""
+
+    def __init__(self, **encoder_kwargs):
+        super().__init__()
+        self.encoder = KTFormer(**encoder_kwargs)
+        self.aggregator = SessionHierarchicalAggregator(self.encoder.d)
+
+    def forward(self, cat, x, tau, index):
+        """
+        cat, x, tau: all chunks of the dataset split, shapes (N, T), (N, T, 4), (N, T)
+        index:       (B, S, C) long tensor of chunk numbers for B participants; -1 = padding
+        returns:     (B,) one logit per participant
+        """
+        chunk_mask = index >= 0
+        used = index[chunk_mask]                                            # the real chunk numbers
+        z_used, _ = self.encoder.encode(cat[used], x[used], tau[used])
+        z = z_used.new_zeros(*index.shape, z_used.shape[-1])                # (B, S, C, d)
+        z[chunk_mask] = z_used
+        participant_vecs, _, _ = self.aggregator(z, chunk_mask)
+        return self.encoder.head(participant_vecs).squeeze(-1)
+
+
 class HierarchicalAggregator(nn.Module):
-    """Second level: attend over the M session vectors of one subject-day (paper Stage 4)."""
+    """NOT USED (needs real session timestamps). Attention over session vectors + hour-of-day encoding."""
 
     def __init__(self, d=64, n_heads=4, dropout=0.2):
         super().__init__()

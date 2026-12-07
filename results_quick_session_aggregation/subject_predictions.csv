@@ -1,0 +1,496 @@
+subject,y,p,model
+p001,0,0.3358991045637073,GB baseline (summary stats)
+p002,0,0.5006009917331978,GB baseline (summary stats)
+p003,0,0.09985674051918991,GB baseline (summary stats)
+p004,0,0.470459601733825,GB baseline (summary stats)
+p005,0,0.48746380012939333,GB baseline (summary stats)
+p006,0,0.3713405210722056,GB baseline (summary stats)
+p007,1,0.8931359427588147,GB baseline (summary stats)
+p008,1,0.12638328238650526,GB baseline (summary stats)
+p009,1,0.6687560672548918,GB baseline (summary stats)
+p010,0,0.41330458270235587,GB baseline (summary stats)
+p011,1,0.46191999468546363,GB baseline (summary stats)
+p012,0,0.23660125600862536,GB baseline (summary stats)
+p013,1,0.630578568835923,GB baseline (summary stats)
+p014,0,0.6535400058320358,GB baseline (summary stats)
+p015,0,0.48332570086031773,GB baseline (summary stats)
+p016,1,0.11593219671701814,GB baseline (summary stats)
+p017,1,0.421289121304507,GB baseline (summary stats)
+p018,1,0.5558173727570175,GB baseline (summary stats)
+p019,1,0.22677475424908658,GB baseline (summary stats)
+p020,0,0.5082477300897363,GB baseline (summary stats)
+p021,0,0.41191815469304827,GB baseline (summary stats)
+p022,1,0.3132140604063375,GB baseline (summary stats)
+p023,0,0.7649776783805626,GB baseline (summary stats)
+p024,0,0.3394251153700847,GB baseline (summary stats)
+p025,1,0.3822564110654727,GB baseline (summary stats)
+p026,1,0.1648219025452232,GB baseline (summary stats)
+p027,1,0.7037088159826946,GB baseline (summary stats)
+p028,1,0.35471665663719626,GB baseline (summary stats)
+p029,0,0.43085510322193876,GB baseline (summary stats)
+p030,1,0.35144486039324707,GB baseline (summary stats)
+p031,1,0.23185372888873318,GB baseline (summary stats)
+p032,1,0.4183004223502752,GB baseline (summary stats)
+p033,0,0.07079780798962909,GB baseline (summary stats)
+p034,0,0.26865163868639635,GB baseline (summary stats)
+p035,1,0.5995835407297833,GB baseline (summary stats)
+p036,1,0.2288341512852355,GB baseline (summary stats)
+p037,0,0.5689566003168749,GB baseline (summary stats)
+p038,1,0.22893585885845752,GB baseline (summary stats)
+p039,0,0.18893300974084493,GB baseline (summary stats)
+p040,0,0.5759514783641797,GB baseline (summary stats)
+p041,1,0.5976695529668741,GB baseline (summary stats)
+p042,0,0.33457163364765824,GB baseline (summary stats)
+p043,0,0.23421371802611546,GB baseline (summary stats)
+p044,0,0.39679002470043345,GB baseline (summary stats)
+p045,0,0.4667386586173119,GB baseline (summary stats)
+p046,0,0.5446560858204399,GB baseline (summary stats)
+p047,0,0.20049649027886793,GB baseline (summary stats)
+p048,0,0.2628198015135866,GB baseline (summary stats)
+p049,0,0.20628874276594542,GB baseline (summary stats)
+p050,0,0.4933119095459019,GB baseline (summary stats)
+p051,0,0.1748725063503205,GB baseline (summary stats)
+p052,0,0.4558936242932077,GB baseline (summary stats)
+p053,0,0.17848309589524242,GB baseline (summary stats)
+p054,1,0.6857522132707184,GB baseline (summary stats)
+p055,1,0.7056789489717195,GB baseline (summary stats)
+p056,1,0.747723888596081,GB baseline (summary stats)
+p057,0,0.2361002016916053,GB baseline (summary stats)
+p058,0,0.4125100564897051,GB baseline (summary stats)
+p059,0,0.33723289770521464,GB baseline (summary stats)
+p060,1,0.7140098117147382,GB baseline (summary stats)
+p061,0,0.4359642926353547,GB baseline (summary stats)
+p062,1,0.5466702333852785,GB baseline (summary stats)
+p063,0,0.33632165575747813,GB baseline (summary stats)
+p064,1,0.16843780591064067,GB baseline (summary stats)
+p065,0,0.3899191664415902,GB baseline (summary stats)
+p066,1,0.16258197357118329,GB baseline (summary stats)
+p067,0,0.25695890626733087,GB baseline (summary stats)
+p068,0,0.7031458474293382,GB baseline (summary stats)
+p069,0,0.242029269393585,GB baseline (summary stats)
+p070,0,0.3379017324988085,GB baseline (summary stats)
+p071,0,0.6048829467756106,GB baseline (summary stats)
+p072,0,0.5588670012548496,GB baseline (summary stats)
+p073,0,0.22213572644959373,GB baseline (summary stats)
+p074,0,0.5444555347739501,GB baseline (summary stats)
+p075,1,0.7515819028098314,GB baseline (summary stats)
+p076,1,0.47226240636170297,GB baseline (summary stats)
+p077,0,0.14798541130863768,GB baseline (summary stats)
+p078,0,0.2184071939161065,GB baseline (summary stats)
+p079,0,0.5136673876776905,GB baseline (summary stats)
+p080,1,0.40499911923060145,GB baseline (summary stats)
+p081,1,0.3830987855318794,GB baseline (summary stats)
+p082,0,0.20425195460184584,GB baseline (summary stats)
+p083,0,0.24529239823262666,GB baseline (summary stats)
+p084,0,0.8658912115326114,GB baseline (summary stats)
+p085,0,0.5971467260287798,GB baseline (summary stats)
+p086,1,0.7261571847449144,GB baseline (summary stats)
+p087,0,0.32514462624405605,GB baseline (summary stats)
+p088,0,0.1977421911632297,GB baseline (summary stats)
+p089,1,0.30259836333453516,GB baseline (summary stats)
+p090,0,0.31719550578040207,GB baseline (summary stats)
+p091,1,0.3372763694596621,GB baseline (summary stats)
+p092,0,0.16846230074927782,GB baseline (summary stats)
+p093,0,0.20334779494836952,GB baseline (summary stats)
+p094,1,0.29037029976320783,GB baseline (summary stats)
+p095,1,0.7995468406093904,GB baseline (summary stats)
+p097,0,0.38937371893299355,GB baseline (summary stats)
+p098,1,0.37840022271746837,GB baseline (summary stats)
+p099,0,0.2769502349139436,GB baseline (summary stats)
+p100,1,0.2533805177073624,GB baseline (summary stats)
+p001,0,0.5137767195701599,"Transformer, index RoPE"
+p002,0,0.5032978653907776,"Transformer, index RoPE"
+p003,0,0.4603658616542816,"Transformer, index RoPE"
+p004,0,0.4482315182685852,"Transformer, index RoPE"
+p005,0,0.5071982741355896,"Transformer, index RoPE"
+p006,0,0.49139949679374695,"Transformer, index RoPE"
+p007,1,0.5169113874435425,"Transformer, index RoPE"
+p008,1,0.5106711983680725,"Transformer, index RoPE"
+p009,1,0.47013765573501587,"Transformer, index RoPE"
+p010,0,0.524600625038147,"Transformer, index RoPE"
+p011,1,0.46513596177101135,"Transformer, index RoPE"
+p012,0,0.4569225311279297,"Transformer, index RoPE"
+p013,1,0.5021191835403442,"Transformer, index RoPE"
+p014,0,0.5064261555671692,"Transformer, index RoPE"
+p015,0,0.4782618582248688,"Transformer, index RoPE"
+p016,1,0.5121795535087585,"Transformer, index RoPE"
+p017,1,0.5064905881881714,"Transformer, index RoPE"
+p018,1,0.5143067836761475,"Transformer, index RoPE"
+p019,1,0.4782564043998718,"Transformer, index RoPE"
+p020,0,0.4981529116630554,"Transformer, index RoPE"
+p021,0,0.5029091238975525,"Transformer, index RoPE"
+p022,1,0.4654269516468048,"Transformer, index RoPE"
+p023,0,0.5205850601196289,"Transformer, index RoPE"
+p024,0,0.5123698115348816,"Transformer, index RoPE"
+p025,1,0.5139838457107544,"Transformer, index RoPE"
+p026,1,0.5011352896690369,"Transformer, index RoPE"
+p027,1,0.4879547655582428,"Transformer, index RoPE"
+p028,1,0.46983057260513306,"Transformer, index RoPE"
+p029,0,0.5145040154457092,"Transformer, index RoPE"
+p030,1,0.5077157020568848,"Transformer, index RoPE"
+p031,1,0.47157084941864014,"Transformer, index RoPE"
+p032,1,0.511594831943512,"Transformer, index RoPE"
+p033,0,0.5033424496650696,"Transformer, index RoPE"
+p034,0,0.4647274911403656,"Transformer, index RoPE"
+p035,1,0.4911317527294159,"Transformer, index RoPE"
+p036,1,0.4844968914985657,"Transformer, index RoPE"
+p037,0,0.5167787075042725,"Transformer, index RoPE"
+p038,1,0.5045832991600037,"Transformer, index RoPE"
+p039,0,0.4720827341079712,"Transformer, index RoPE"
+p040,0,0.501792848110199,"Transformer, index RoPE"
+p041,1,0.5075639486312866,"Transformer, index RoPE"
+p042,0,0.4616248607635498,"Transformer, index RoPE"
+p043,0,0.49239814281463623,"Transformer, index RoPE"
+p044,0,0.5105049014091492,"Transformer, index RoPE"
+p045,0,0.46127673983573914,"Transformer, index RoPE"
+p046,0,0.48501354455947876,"Transformer, index RoPE"
+p047,0,0.45711424946784973,"Transformer, index RoPE"
+p048,0,0.5030725002288818,"Transformer, index RoPE"
+p049,0,0.47818896174430847,"Transformer, index RoPE"
+p050,0,0.5142842531204224,"Transformer, index RoPE"
+p051,0,0.5044810175895691,"Transformer, index RoPE"
+p052,0,0.4823499619960785,"Transformer, index RoPE"
+p053,0,0.4732547104358673,"Transformer, index RoPE"
+p054,1,0.5107297897338867,"Transformer, index RoPE"
+p055,1,0.5103708505630493,"Transformer, index RoPE"
+p056,1,0.4876420199871063,"Transformer, index RoPE"
+p057,0,0.4760341942310333,"Transformer, index RoPE"
+p058,0,0.46968668699264526,"Transformer, index RoPE"
+p059,0,0.5074810981750488,"Transformer, index RoPE"
+p060,1,0.4863688051700592,"Transformer, index RoPE"
+p061,0,0.48323410749435425,"Transformer, index RoPE"
+p062,1,0.512316107749939,"Transformer, index RoPE"
+p063,0,0.5164803266525269,"Transformer, index RoPE"
+p064,1,0.5104938745498657,"Transformer, index RoPE"
+p065,0,0.5003960132598877,"Transformer, index RoPE"
+p066,1,0.49954479932785034,"Transformer, index RoPE"
+p067,0,0.4797503650188446,"Transformer, index RoPE"
+p068,0,0.5046947598457336,"Transformer, index RoPE"
+p069,0,0.46439990401268005,"Transformer, index RoPE"
+p070,0,0.4646875262260437,"Transformer, index RoPE"
+p071,0,0.5126279592514038,"Transformer, index RoPE"
+p072,0,0.5198876261711121,"Transformer, index RoPE"
+p073,0,0.47160372138023376,"Transformer, index RoPE"
+p074,0,0.5045373439788818,"Transformer, index RoPE"
+p075,1,0.5201629400253296,"Transformer, index RoPE"
+p076,1,0.47575515508651733,"Transformer, index RoPE"
+p077,0,0.5041190981864929,"Transformer, index RoPE"
+p078,0,0.4837699234485626,"Transformer, index RoPE"
+p079,0,0.4882931709289551,"Transformer, index RoPE"
+p080,1,0.5068991184234619,"Transformer, index RoPE"
+p081,1,0.46255525946617126,"Transformer, index RoPE"
+p082,0,0.5115381479263306,"Transformer, index RoPE"
+p083,0,0.4785134196281433,"Transformer, index RoPE"
+p084,0,0.4908827543258667,"Transformer, index RoPE"
+p085,0,0.5098153948783875,"Transformer, index RoPE"
+p086,1,0.5203782916069031,"Transformer, index RoPE"
+p087,0,0.5086938142776489,"Transformer, index RoPE"
+p088,0,0.4737880527973175,"Transformer, index RoPE"
+p089,1,0.5141453742980957,"Transformer, index RoPE"
+p090,0,0.5055990815162659,"Transformer, index RoPE"
+p091,1,0.5035572052001953,"Transformer, index RoPE"
+p092,0,0.5068373084068298,"Transformer, index RoPE"
+p093,0,0.4671829044818878,"Transformer, index RoPE"
+p094,1,0.4884589910507202,"Transformer, index RoPE"
+p095,1,0.5251356363296509,"Transformer, index RoPE"
+p097,0,0.5095421075820923,"Transformer, index RoPE"
+p098,1,0.49857014417648315,"Transformer, index RoPE"
+p099,0,0.5077347159385681,"Transformer, index RoPE"
+p100,1,0.45917949080467224,"Transformer, index RoPE"
+p001,0,0.5140520930290222,"KT-Former, time RoPE (ours)"
+p002,0,0.5033943057060242,"KT-Former, time RoPE (ours)"
+p003,0,0.4602188467979431,"KT-Former, time RoPE (ours)"
+p004,0,0.4484177231788635,"KT-Former, time RoPE (ours)"
+p005,0,0.5071834325790405,"KT-Former, time RoPE (ours)"
+p006,0,0.4913226366043091,"KT-Former, time RoPE (ours)"
+p007,1,0.5169925093650818,"KT-Former, time RoPE (ours)"
+p008,1,0.510734498500824,"KT-Former, time RoPE (ours)"
+p009,1,0.47017791867256165,"KT-Former, time RoPE (ours)"
+p010,0,0.5248036980628967,"KT-Former, time RoPE (ours)"
+p011,1,0.46518176794052124,"KT-Former, time RoPE (ours)"
+p012,0,0.45696356892585754,"KT-Former, time RoPE (ours)"
+p013,1,0.5020338892936707,"KT-Former, time RoPE (ours)"
+p014,0,0.506460428237915,"KT-Former, time RoPE (ours)"
+p015,0,0.4783361554145813,"KT-Former, time RoPE (ours)"
+p016,1,0.5124557018280029,"KT-Former, time RoPE (ours)"
+p017,1,0.5065931081771851,"KT-Former, time RoPE (ours)"
+p018,1,0.5144107341766357,"KT-Former, time RoPE (ours)"
+p019,1,0.4782477915287018,"KT-Former, time RoPE (ours)"
+p020,0,0.4980175793170929,"KT-Former, time RoPE (ours)"
+p021,0,0.5028688907623291,"KT-Former, time RoPE (ours)"
+p022,1,0.4655064046382904,"KT-Former, time RoPE (ours)"
+p023,0,0.520700216293335,"KT-Former, time RoPE (ours)"
+p024,0,0.5124910473823547,"KT-Former, time RoPE (ours)"
+p025,1,0.5141260623931885,"KT-Former, time RoPE (ours)"
+p026,1,0.5012986660003662,"KT-Former, time RoPE (ours)"
+p027,1,0.4879244565963745,"KT-Former, time RoPE (ours)"
+p028,1,0.4699499309062958,"KT-Former, time RoPE (ours)"
+p029,0,0.5146487951278687,"KT-Former, time RoPE (ours)"
+p030,1,0.5077506899833679,"KT-Former, time RoPE (ours)"
+p031,1,0.47163569927215576,"KT-Former, time RoPE (ours)"
+p032,1,0.5116447806358337,"KT-Former, time RoPE (ours)"
+p033,0,0.5035396218299866,"KT-Former, time RoPE (ours)"
+p034,0,0.4647797644138336,"KT-Former, time RoPE (ours)"
+p035,1,0.4911620616912842,"KT-Former, time RoPE (ours)"
+p036,1,0.48453783988952637,"KT-Former, time RoPE (ours)"
+p037,0,0.5166456699371338,"KT-Former, time RoPE (ours)"
+p038,1,0.5046533942222595,"KT-Former, time RoPE (ours)"
+p039,0,0.4720340073108673,"KT-Former, time RoPE (ours)"
+p040,0,0.5018782615661621,"KT-Former, time RoPE (ours)"
+p041,1,0.5075734853744507,"KT-Former, time RoPE (ours)"
+p042,0,0.4616739749908447,"KT-Former, time RoPE (ours)"
+p043,0,0.4925205409526825,"KT-Former, time RoPE (ours)"
+p044,0,0.5105584859848022,"KT-Former, time RoPE (ours)"
+p045,0,0.4612467586994171,"KT-Former, time RoPE (ours)"
+p046,0,0.484986275434494,"KT-Former, time RoPE (ours)"
+p047,0,0.45715004205703735,"KT-Former, time RoPE (ours)"
+p048,0,0.503177285194397,"KT-Former, time RoPE (ours)"
+p049,0,0.47818946838378906,"KT-Former, time RoPE (ours)"
+p050,0,0.5142027735710144,"KT-Former, time RoPE (ours)"
+p051,0,0.504607081413269,"KT-Former, time RoPE (ours)"
+p052,0,0.48233747482299805,"KT-Former, time RoPE (ours)"
+p053,0,0.4733452796936035,"KT-Former, time RoPE (ours)"
+p054,1,0.5106856822967529,"KT-Former, time RoPE (ours)"
+p055,1,0.5105138421058655,"KT-Former, time RoPE (ours)"
+p056,1,0.4876124858856201,"KT-Former, time RoPE (ours)"
+p057,0,0.47607114911079407,"KT-Former, time RoPE (ours)"
+p058,0,0.46978306770324707,"KT-Former, time RoPE (ours)"
+p059,0,0.5074399709701538,"KT-Former, time RoPE (ours)"
+p060,1,0.48635950684547424,"KT-Former, time RoPE (ours)"
+p061,0,0.48327454924583435,"KT-Former, time RoPE (ours)"
+p062,1,0.5123976469039917,"KT-Former, time RoPE (ours)"
+p063,0,0.516498327255249,"KT-Former, time RoPE (ours)"
+p064,1,0.5103629231452942,"KT-Former, time RoPE (ours)"
+p065,0,0.5005170702934265,"KT-Former, time RoPE (ours)"
+p066,1,0.49945884943008423,"KT-Former, time RoPE (ours)"
+p067,0,0.4797077476978302,"KT-Former, time RoPE (ours)"
+p068,0,0.5048106908798218,"KT-Former, time RoPE (ours)"
+p069,0,0.46445196866989136,"KT-Former, time RoPE (ours)"
+p070,0,0.4647666811943054,"KT-Former, time RoPE (ours)"
+p071,0,0.5126668214797974,"KT-Former, time RoPE (ours)"
+p072,0,0.5195808410644531,"KT-Former, time RoPE (ours)"
+p073,0,0.47146186232566833,"KT-Former, time RoPE (ours)"
+p074,0,0.5046001672744751,"KT-Former, time RoPE (ours)"
+p075,1,0.5201280117034912,"KT-Former, time RoPE (ours)"
+p076,1,0.4757250249385834,"KT-Former, time RoPE (ours)"
+p077,0,0.5042635798454285,"KT-Former, time RoPE (ours)"
+p078,0,0.48351556062698364,"KT-Former, time RoPE (ours)"
+p079,0,0.48828333616256714,"KT-Former, time RoPE (ours)"
+p080,1,0.50682133436203,"KT-Former, time RoPE (ours)"
+p081,1,0.4625476002693176,"KT-Former, time RoPE (ours)"
+p082,0,0.511357307434082,"KT-Former, time RoPE (ours)"
+p083,0,0.47852224111557007,"KT-Former, time RoPE (ours)"
+p084,0,0.49087291955947876,"KT-Former, time RoPE (ours)"
+p085,0,0.509791910648346,"KT-Former, time RoPE (ours)"
+p086,1,0.5201917886734009,"KT-Former, time RoPE (ours)"
+p087,0,0.5087568163871765,"KT-Former, time RoPE (ours)"
+p088,0,0.47393491864204407,"KT-Former, time RoPE (ours)"
+p089,1,0.5138627290725708,"KT-Former, time RoPE (ours)"
+p090,0,0.5055598020553589,"KT-Former, time RoPE (ours)"
+p091,1,0.5034445524215698,"KT-Former, time RoPE (ours)"
+p092,0,0.5068667531013489,"KT-Former, time RoPE (ours)"
+p093,0,0.4672855734825134,"KT-Former, time RoPE (ours)"
+p094,1,0.48845523595809937,"KT-Former, time RoPE (ours)"
+p095,1,0.5252928137779236,"KT-Former, time RoPE (ours)"
+p097,0,0.5096129775047302,"KT-Former, time RoPE (ours)"
+p098,1,0.4985291361808777,"KT-Former, time RoPE (ours)"
+p099,0,0.5078216195106506,"KT-Former, time RoPE (ours)"
+p100,1,0.4592019319534302,"KT-Former, time RoPE (ours)"
+p001,0,0.5136752724647522,Ablation: no position
+p002,0,0.5030835270881653,Ablation: no position
+p003,0,0.46064308285713196,Ablation: no position
+p004,0,0.4480248689651489,Ablation: no position
+p005,0,0.506610095500946,Ablation: no position
+p006,0,0.49119025468826294,Ablation: no position
+p007,1,0.5175045728683472,Ablation: no position
+p008,1,0.5103331804275513,Ablation: no position
+p009,1,0.4701855182647705,Ablation: no position
+p010,0,0.5255255103111267,Ablation: no position
+p011,1,0.4649363160133362,Ablation: no position
+p012,0,0.4562830626964569,Ablation: no position
+p013,1,0.5019940137863159,Ablation: no position
+p014,0,0.5058002471923828,Ablation: no position
+p015,0,0.4781458079814911,Ablation: no position
+p016,1,0.5117621421813965,Ablation: no position
+p017,1,0.5062039494514465,Ablation: no position
+p018,1,0.5151389837265015,Ablation: no position
+p019,1,0.47809550166130066,Ablation: no position
+p020,0,0.4978669583797455,Ablation: no position
+p021,0,0.5025337338447571,Ablation: no position
+p022,1,0.4650987684726715,Ablation: no position
+p023,0,0.5214431881904602,Ablation: no position
+p024,0,0.511886715888977,Ablation: no position
+p025,1,0.5143333077430725,Ablation: no position
+p026,1,0.5003270506858826,Ablation: no position
+p027,1,0.4884282052516937,Ablation: no position
+p028,1,0.46923404932022095,Ablation: no position
+p029,0,0.5146889686584473,Ablation: no position
+p030,1,0.5074871182441711,Ablation: no position
+p031,1,0.4712960720062256,Ablation: no position
+p032,1,0.5114171504974365,Ablation: no position
+p033,0,0.5027194023132324,Ablation: no position
+p034,0,0.4643564820289612,Ablation: no position
+p035,1,0.49166780710220337,Ablation: no position
+p036,1,0.4846380650997162,Ablation: no position
+p037,0,0.5164044499397278,Ablation: no position
+p038,1,0.5043275952339172,Ablation: no position
+p039,0,0.4724105894565582,Ablation: no position
+p040,0,0.501308023929596,Ablation: no position
+p041,1,0.5074114203453064,Ablation: no position
+p042,0,0.4612739384174347,Ablation: no position
+p043,0,0.4916157126426697,Ablation: no position
+p044,0,0.5098828077316284,Ablation: no position
+p045,0,0.4614594280719757,Ablation: no position
+p046,0,0.485542893409729,Ablation: no position
+p047,0,0.45706993341445923,Ablation: no position
+p048,0,0.5027238726615906,Ablation: no position
+p049,0,0.477897047996521,Ablation: no position
+p050,0,0.514332115650177,Ablation: no position
+p051,0,0.5043424367904663,Ablation: no position
+p052,0,0.4826148748397827,Ablation: no position
+p053,0,0.47284814715385437,Ablation: no position
+p054,1,0.510180652141571,Ablation: no position
+p055,1,0.5100443363189697,Ablation: no position
+p056,1,0.4881797730922699,Ablation: no position
+p057,0,0.47588658332824707,Ablation: no position
+p058,0,0.46891605854034424,Ablation: no position
+p059,0,0.5070388317108154,Ablation: no position
+p060,1,0.48664209246635437,Ablation: no position
+p061,0,0.4831342101097107,Ablation: no position
+p062,1,0.5128725171089172,Ablation: no position
+p063,0,0.5171690583229065,Ablation: no position
+p064,1,0.5105348825454712,Ablation: no position
+p065,0,0.49974894523620605,Ablation: no position
+p066,1,0.49966204166412354,Ablation: no position
+p067,0,0.47955960035324097,Ablation: no position
+p068,0,0.5043570399284363,Ablation: no position
+p069,0,0.4642089307308197,Ablation: no position
+p070,0,0.4640750586986542,Ablation: no position
+p071,0,0.5117851495742798,Ablation: no position
+p072,0,0.5199175477027893,Ablation: no position
+p073,0,0.4719688892364502,Ablation: no position
+p074,0,0.5038561224937439,Ablation: no position
+p075,1,0.5194461345672607,Ablation: no position
+p076,1,0.4758998155593872,Ablation: no position
+p077,0,0.5038605332374573,Ablation: no position
+p078,0,0.4834928810596466,Ablation: no position
+p079,0,0.48874396085739136,Ablation: no position
+p080,1,0.5074747800827026,Ablation: no position
+p081,1,0.4627445936203003,Ablation: no position
+p082,0,0.5106754302978516,Ablation: no position
+p083,0,0.4786415100097656,Ablation: no position
+p084,0,0.491349995136261,Ablation: no position
+p085,0,0.5091354250907898,Ablation: no position
+p086,1,0.5204241275787354,Ablation: no position
+p087,0,0.5081426501274109,Ablation: no position
+p088,0,0.4737885892391205,Ablation: no position
+p089,1,0.513264000415802,Ablation: no position
+p090,0,0.5053392648696899,Ablation: no position
+p091,1,0.5030866265296936,Ablation: no position
+p092,0,0.5064659714698792,Ablation: no position
+p093,0,0.46666526794433594,Ablation: no position
+p094,1,0.48882851004600525,Ablation: no position
+p095,1,0.5261940956115723,Ablation: no position
+p097,0,0.5092504024505615,Ablation: no position
+p098,1,0.4984085261821747,Ablation: no position
+p099,0,0.5072180032730103,Ablation: no position
+p100,1,0.45911020040512085,Ablation: no position
+p001,0,0.5192885994911194,"Ablation: time RoPE, no key tokens"
+p002,0,0.502144455909729,"Ablation: time RoPE, no key tokens"
+p003,0,0.41740572452545166,"Ablation: time RoPE, no key tokens"
+p004,0,0.5078991055488586,"Ablation: time RoPE, no key tokens"
+p005,0,0.5083942413330078,"Ablation: time RoPE, no key tokens"
+p006,0,0.4162479341030121,"Ablation: time RoPE, no key tokens"
+p007,1,0.5260857939720154,"Ablation: time RoPE, no key tokens"
+p008,1,0.43669363856315613,"Ablation: time RoPE, no key tokens"
+p009,1,0.5169876217842102,"Ablation: time RoPE, no key tokens"
+p010,0,0.5361815690994263,"Ablation: time RoPE, no key tokens"
+p011,1,0.4991476833820343,"Ablation: time RoPE, no key tokens"
+p012,0,0.4388587772846222,"Ablation: time RoPE, no key tokens"
+p013,1,0.4481089115142822,"Ablation: time RoPE, no key tokens"
+p014,0,0.5230292677879333,"Ablation: time RoPE, no key tokens"
+p015,0,0.5033459663391113,"Ablation: time RoPE, no key tokens"
+p016,1,0.5192293524742126,"Ablation: time RoPE, no key tokens"
+p017,1,0.4459584951400757,"Ablation: time RoPE, no key tokens"
+p018,1,0.5301635265350342,"Ablation: time RoPE, no key tokens"
+p019,1,0.4964943826198578,"Ablation: time RoPE, no key tokens"
+p020,0,0.4071364402770996,"Ablation: time RoPE, no key tokens"
+p021,0,0.4474106431007385,"Ablation: time RoPE, no key tokens"
+p022,1,0.44481348991394043,"Ablation: time RoPE, no key tokens"
+p023,0,0.5349539518356323,"Ablation: time RoPE, no key tokens"
+p024,0,0.4460739493370056,"Ablation: time RoPE, no key tokens"
+p025,1,0.5239884257316589,"Ablation: time RoPE, no key tokens"
+p026,1,0.497162789106369,"Ablation: time RoPE, no key tokens"
+p027,1,0.4854942262172699,"Ablation: time RoPE, no key tokens"
+p028,1,0.4807005822658539,"Ablation: time RoPE, no key tokens"
+p029,0,0.5314115881919861,"Ablation: time RoPE, no key tokens"
+p030,1,0.5290047526359558,"Ablation: time RoPE, no key tokens"
+p031,1,0.5182594656944275,"Ablation: time RoPE, no key tokens"
+p032,1,0.5382280349731445,"Ablation: time RoPE, no key tokens"
+p033,0,0.42093390226364136,"Ablation: time RoPE, no key tokens"
+p034,0,0.4717774987220764,"Ablation: time RoPE, no key tokens"
+p035,1,0.4977177083492279,"Ablation: time RoPE, no key tokens"
+p036,1,0.4951026737689972,"Ablation: time RoPE, no key tokens"
+p037,0,0.5266714096069336,"Ablation: time RoPE, no key tokens"
+p038,1,0.44135767221450806,"Ablation: time RoPE, no key tokens"
+p039,0,0.4583832621574402,"Ablation: time RoPE, no key tokens"
+p040,0,0.4942229390144348,"Ablation: time RoPE, no key tokens"
+p041,1,0.5510923862457275,"Ablation: time RoPE, no key tokens"
+p042,0,0.43563032150268555,"Ablation: time RoPE, no key tokens"
+p043,0,0.45971181988716125,"Ablation: time RoPE, no key tokens"
+p044,0,0.4290250241756439,"Ablation: time RoPE, no key tokens"
+p045,0,0.5049322843551636,"Ablation: time RoPE, no key tokens"
+p046,0,0.48185938596725464,"Ablation: time RoPE, no key tokens"
+p047,0,0.4491456151008606,"Ablation: time RoPE, no key tokens"
+p048,0,0.5189120769500732,"Ablation: time RoPE, no key tokens"
+p049,0,0.4999457001686096,"Ablation: time RoPE, no key tokens"
+p050,0,0.5023600459098816,"Ablation: time RoPE, no key tokens"
+p051,0,0.5182764530181885,"Ablation: time RoPE, no key tokens"
+p052,0,0.47506195306777954,"Ablation: time RoPE, no key tokens"
+p053,0,0.5169901847839355,"Ablation: time RoPE, no key tokens"
+p054,1,0.4542520046234131,"Ablation: time RoPE, no key tokens"
+p055,1,0.5171117186546326,"Ablation: time RoPE, no key tokens"
+p056,1,0.48130008578300476,"Ablation: time RoPE, no key tokens"
+p057,0,0.492603600025177,"Ablation: time RoPE, no key tokens"
+p058,0,0.487842857837677,"Ablation: time RoPE, no key tokens"
+p059,0,0.47519609332084656,"Ablation: time RoPE, no key tokens"
+p060,1,0.4873674809932709,"Ablation: time RoPE, no key tokens"
+p061,0,0.510530412197113,"Ablation: time RoPE, no key tokens"
+p062,1,0.5276774764060974,"Ablation: time RoPE, no key tokens"
+p063,0,0.5339437127113342,"Ablation: time RoPE, no key tokens"
+p064,1,0.5153040885925293,"Ablation: time RoPE, no key tokens"
+p065,0,0.48503854870796204,"Ablation: time RoPE, no key tokens"
+p066,1,0.46480780839920044,"Ablation: time RoPE, no key tokens"
+p067,0,0.49564650654792786,"Ablation: time RoPE, no key tokens"
+p068,0,0.5242506265640259,"Ablation: time RoPE, no key tokens"
+p069,0,0.4767981767654419,"Ablation: time RoPE, no key tokens"
+p070,0,0.4574933350086212,"Ablation: time RoPE, no key tokens"
+p071,0,0.3838333189487457,"Ablation: time RoPE, no key tokens"
+p072,0,0.519985556602478,"Ablation: time RoPE, no key tokens"
+p073,0,0.477048397064209,"Ablation: time RoPE, no key tokens"
+p074,0,0.5039812922477722,"Ablation: time RoPE, no key tokens"
+p075,1,0.43588951230049133,"Ablation: time RoPE, no key tokens"
+p076,1,0.47287556529045105,"Ablation: time RoPE, no key tokens"
+p077,0,0.5172314643859863,"Ablation: time RoPE, no key tokens"
+p078,0,0.36554914712905884,"Ablation: time RoPE, no key tokens"
+p079,0,0.49609053134918213,"Ablation: time RoPE, no key tokens"
+p080,1,0.5014247298240662,"Ablation: time RoPE, no key tokens"
+p081,1,0.4860313832759857,"Ablation: time RoPE, no key tokens"
+p082,0,0.4047744870185852,"Ablation: time RoPE, no key tokens"
+p083,0,0.478668212890625,"Ablation: time RoPE, no key tokens"
+p084,0,0.4909025728702545,"Ablation: time RoPE, no key tokens"
+p085,0,0.46603330969810486,"Ablation: time RoPE, no key tokens"
+p086,1,0.494876503944397,"Ablation: time RoPE, no key tokens"
+p087,0,0.5053740739822388,"Ablation: time RoPE, no key tokens"
+p088,0,0.5318848490715027,"Ablation: time RoPE, no key tokens"
+p089,1,0.4606943726539612,"Ablation: time RoPE, no key tokens"
+p090,0,0.43552979826927185,"Ablation: time RoPE, no key tokens"
+p091,1,0.3877562880516052,"Ablation: time RoPE, no key tokens"
+p092,0,0.4867571294307709,"Ablation: time RoPE, no key tokens"
+p093,0,0.4904111325740814,"Ablation: time RoPE, no key tokens"
+p094,1,0.4862608313560486,"Ablation: time RoPE, no key tokens"
+p095,1,0.5380542278289795,"Ablation: time RoPE, no key tokens"
+p097,0,0.537578284740448,"Ablation: time RoPE, no key tokens"
+p098,1,0.43484562635421753,"Ablation: time RoPE, no key tokens"
+p099,0,0.49538150429725647,"Ablation: time RoPE, no key tokens"
+p100,1,0.46711239218711853,"Ablation: time RoPE, no key tokens"

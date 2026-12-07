@@ -1,0 +1,41 @@
+{
+  "seeds": 1,
+  "folds": 5,
+  "epochs": 2,
+  "chunk_len": 128,
+  "label": "gender (Female=1, Male=0) - proxy task, not depression",
+  "models": {
+    "A. Chunk Transformer, index RoPE": {
+      "role": "baseline",
+      "kind": "chunk",
+      "pos_mode": "index"
+    },
+    "B. Chunk KT-Former, time RoPE": {
+      "role": "baseline",
+      "kind": "chunk",
+      "pos_mode": "time"
+    },
+    "C. Hierarchical KT-Former, time RoPE": {
+      "role": "proposed",
+      "kind": "hier",
+      "pos_mode": "time"
+    },
+    "D. Hierarchical, no positional encoding": {
+      "role": "ablation",
+      "kind": "hier",
+      "pos_mode": "none"
+    },
+    "E. Hierarchical, time RoPE, no key tokens": {
+      "role": "ablation",
+      "kind": "hier",
+      "pos_mode": "time",
+      "use_key_tokens": false
+    },
+    "F. Gradient Boosting, summary statistics": {
+      "role": "baseline",
+      "kind": "gb"
+    }
+  },
+  "torch": "2.8.0",
+  "python": "3.9.6"
+}
